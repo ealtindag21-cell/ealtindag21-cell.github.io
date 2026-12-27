@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Efe Altindag | Business &amp; Data Analytics Portfolio</title>
+<style>
+  :root {
+    --navy-950: #071326;
+    --navy-900: #0b1c36;
+    --navy-800: #16335e;
+    --navy-700: #1e4680;
+    --gold-500: #d4a64a;
+    --gold-300: #f5d88d;
+    --slate-900: #0f172a;
+    --slate-700: #334155;
+    --slate-500: #64748b;
+    --slate-200: #e2e8f0;
+    --slate-100: #f1f5f9;
+    --bg: #f8fafc;
+    --green: #16a34a;
+    --coral: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--slate-900);
+    line-height: 1.55;
+  }
+
+  /* Nav */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(11, 28, 54, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(212, 166, 74, 0.35);
+  }
+  .nav-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+  }
+  .monogram {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #d4a64a, #f2ce7c);
+    color: var(--navy-900);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 14px;
+  }
+  .nav-links {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+  }
+  .nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.15s;
+  }
+  .nav-links a:hover { color: #fff; }
+  .btn-gold {
+    background: linear-gradient(135deg, #d4a64a, #e8be63);
+    color: var(--navy-900) !important;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 700 !important;
+  }
+
+  /* Hero */
+  .hero {
+    background: radial-gradient(circle at 80% 20%, #1e4680 0%, #0b1c36 55%, #071326 100%);
+    color: #fff;
+    padding: 68px 24px 72px;
+    border-bottom: 3px solid var(--gold-500);
+  }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(212, 166, 74, 0.14);
+    border: 1px solid rgba(212, 166, 74, 0.55);
+    color: var(--gold-300);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 99px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1.12;
+    margin-bottom: 14px;
+  }
+  .hero h1 span { color: var(--gold-300); }
+  .hero p {
+    max-width: 720px;
+    font-size: 17px;
+    color: #cbd5e1;
+    margin-bottom: 26px;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #d4a64a, #edc66c);
+    color: var(--navy-900);
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-weight: 800;
+    text-decoration: none;
+    font-size: 14.5px;
+  }
+  .btn-outline {
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    padding: 11px 20px;
+    border-radius: 9px;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 14.5px;
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .btn-outline:hover { background: rgba(255, 255, 255, 0.12); }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+  }
+  .stat-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-top: 3px solid var(--gold-500);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .stat-val { font-size: 24px; font-weight: 800; color: #fff; }
+  .stat-lbl { font-size: 12.5px; color: #cbd5e1; margin-top: 2px; }
+
+  /* Sections */
+  section { padding: 62px 24px; }
+  .sec-kicker {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--navy-700);
+    margin-bottom: 6px;
+  }
+  .sec-title {
+    font-size: clamp(24px, 3.2vw, 32px);
+    font-weight: 800;
+    color: var(--navy-900);
+    margin-bottom: 10px;
+  }
+  .sec-sub {
+    color: var(--slate-500);
+    max-width: 720px;
+    margin-bottom: 28px;
+    font-size: 15.5px;
+  }
+
+  /* Interactive Simulator */
+  .sim-shell {
+    background: #fff;
+    border: 1px solid var(--slate-200);
+    border-radius: 14px;
+    box-shadow: 0 12px 32px rgba(11, 28, 54, 0.07);
+    overflow: hidden;
+  }
+  .sim-tabs {
+    display: flex;
+    background: var(--navy-900);
+    padding: 10px 14px 0;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .sim-tab {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 18px;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .sim-tab.active {
+    background: #fff;
+    color: var(--navy-900);
+  }
+  .sim-body {
+    padding: 26px;
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 28px;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .sim-body { grid-template-columns: 1fr; }
+  }
+  .controls {
+    background: var(--slate-100);
+    border: 1px solid var(--slate-200);
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .ctrl-group label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy-900);
+    margin-bottom: 5px;
+  }
+  .ctrl-group label span {
+    color: var(--navy-700);
+    background: #fff;
+    padding: 1px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--slate-200);
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--navy-800);
+    cursor: pointer;
+  }
+  select {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 7px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--slate-900);
+  }
+  .sim-kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .sk-card {
+    background: #f8fbff;
+    border: 1px solid #d7e3f4;
+    border-top: 3px solid var(--navy-800);
+    border-radius: 9px;
+    padding: 12px 14px;
+  }
+  .sk-card.green { border-top-color: var(--green); background: #f0fdf4; border-color: #bbf7d0; }
+  .sk-card.gold { border-top-color: var(--gold-500); background: #fffbeb; border-color: #fde68a; }
+  .sk-val { font-size: 21px; font-weight: 800; color: var(--navy-900); }
+  .sk-card.green .sk-val { color: #15803d; }
+  .sk-lbl { font-size: 11.5px; color: var(--slate-500); font-weight: 600; margin-top: 2px; }
+  .chart-frame {
+    background: #fff;
+    border: 1px solid var(--slate-200);
+    border-radius: 10px;
+    padding: 14px;
+  }
+  .hidden { display: none !important; }
+
+  /* Projects Grid */
+  .proj-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 20px;
+  }
+  .proj-card {
+    background: #fff;
+    border: 1px solid var(--slate-200);
+    border-top: 4px solid var(--navy-800);
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .proj-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(11, 28, 54, 0.08);
+  }
+  .proj-card.gold { border-top-color: var(--gold-500); }
+  .proj-domain {
+    font-size: 11.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--navy-700);
+    margin-bottom: 6px;
+  }
+  .proj-card h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--navy-900);
+    margin-bottom: 8px;
+  }
+  .proj-metric {
+    display: inline-block;
+    background: #edf3fb;
+    color: var(--navy-800);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+  .proj-card p {
+    font-size: 14px;
+    color: var(--slate-700);
+    margin-bottom: 14px;
+  }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+  .pill {
+    background: var(--slate-100);
+    border: 1px solid var(--slate-200);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--slate-700);
+    padding: 3px 9px;
+    border-radius: 5px;
+  }
+  .proj-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--navy-800);
+    font-weight: 800;
+    font-size: 13.5px;
+    text-decoration: none;
+  }
+  .proj-link:hover { color: var(--gold-500); }
+
+  /* Background Grid */
+  .bg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .bg-card {
+    background: #fff;
+    border: 1px solid var(--slate-200);
+    border-left: 4px solid var(--gold-500);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .bg-card h4 { font-size: 15.5px; color: var(--navy-900); margin-bottom: 6px; }
+  .bg-card p { font-size: 13.5px; color: var(--slate-500); }
+
+  footer {
+    background: var(--navy-900);
+    color: #94a3b8;
+    padding: 36px 24px;
+    text-align: center;
+    font-size: 13.5px;
+    border-top: 3px solid var(--gold-500);
+  }
+  footer a { color: var(--gold-300); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#">
+      <div class="monogram">EA</div>
+      <span>EFE ALTINDAG</span>
+    </a>
+    <div class="nav-links">
+      <a href="#simulator">Live Simulator</a>
+      <a href="#projects">Portfolio (5)</a>
+      <a href="#background">Background</a>
+      <a class="btn-gold" href="mailto:ealtindag21@gmail.com">Contact Me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-badge">🎯 Summer 2027 Intern · UK Full-Time Eligible · Open to UK, Ireland &amp; Europe</div>
+    <h1>Computer Science &amp; <span>Business Analytics</span> Portfolio</h1>
+    <p>
+      Second-year BSc (Hons) Computer Science undergraduate at <strong>UWE Bristol</strong> turning SQL pipelines, predictive machine learning, and commercial modelling into measurable Euro revenue impact.
+    </p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#simulator">Try Interactive ROI &amp; Pricing Simulator ↓</a>
+      <a class="btn-outline" href="https://github.com/ealtindag21-cell" target="_blank">GitHub Profile ↗</a>
+      <a class="btn-outline" href="https://linkedin.com/in/efe-altindag" target="_blank">LinkedIn ↗</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-val">0.870 AUC · 369% ROI</div>
+        <div class="stat-lbl">European SaaS Churn &amp; Retention Engine (12k accounts)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">0.902 AUC · €305k</div>
+        <div class="stat-lbl">FinTech Card Fraud &amp; Risk Engine (25k EU tx)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">+4.91% Profit Lift</div>
+        <div class="stat-lbl">Dynamic Pricing Elasticity Simulator (15k slots)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">UK · Canada · TR</div>
+        <div class="stat-lbl">UWE Bristol CS · Toronto Immersion · EN/TR</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== INTERACTIVE ANALYTICS SIMULATOR ===== -->
+<section id="simulator">
+  <div class="container">
+    <div class="sec-kicker">Interactive Executive Workbench</div>
+    <h2 class="sec-title">Live Business Analytics Simulators</h2>
+    <p class="sec-sub">
+      Test the commercial logic behind my Python &amp; SQL machine learning models directly in your browser. Drag any slider to see how value-weighted segmentation and price elasticity drive real Euro profit.
+    </p>
+
+    <div class="sim-shell">
+      <div class="sim-tabs">
+        <button class="sim-tab active" id="tabBtnChurn" onclick="switchTab('churn')">1. SaaS Churn &amp; Retention ROI Simulator</button>
+        <button class="sim-tab" id="tabBtnPricing" onclick="switchTab('pricing')">2. Dynamic Pricing &amp; Elasticity Simulator</button>
+      </div>
+
+      <!-- TAB 1: CHURN ROI -->
+      <div class="sim-body" id="panelChurn">
+        <div class="controls">
+          <div class="ctrl-group">
+            <label>High-Risk Accounts (≥35% risk) <span id="valRiskAcc">1,173</span></label>
+            <input type="range" id="inRiskAcc" min="300" max="2000" step="10" value="1173" oninput="updateChurnSim()">
+          </div>
+          <div class="ctrl-group">
+            <label>High-Touch CS Tier (Top N ARR) <span id="valTopN">100</span></label>
+            <input type="range" id="inTopN" min="25" max="300" step="5" value="100" oninput="updateChurnSim()">
+          </div>
+          <div class="ctrl-group">
+            <label>High-Touch CS Cost (€ / Account) <span id="valCsCost">€150</span></label>
+            <input type="range" id="inCsCost" min="50" max="300" step="10" value="150" oninput="updateChurnSim()">
+          </div>
+          <div class="ctrl-group">
+            <label>High-Touch Save Rate (%) <span id="valSaveRate">25%</span></label>
+            <input type="range" id="inSaveRate" min="10" max="45" step="1" value="25" oninput="updateChurnSim()">
+          </div>
+          <p style="font-size:12px; color:#64748b; line-height:1.4;">
+            <strong>Insight:</strong> Calling every risky Starter account destroys ROI. Matching high-touch CS to top-ARR accounts while automating low-MRR accounts (€12/account) multiplies return.
+          </p>
+        </div>
+
+        <div>
+          <div class="sim-kpis">
+            <div class="sk-card green">
+              <div class="sk-val" id="outSegRoi">369.4%</div>
+              <div class="sk-lbl">Segmented Strategy ROI</div>
+            </div>
+            <div class="sk-card">
+              <div class="sk-val" id="outNaiveRoi">5.0%</div>
+              <div class="sk-lbl">Naive Blanket Outreach ROI</div>
+            </div>
+            <div class="sk-card gold">
+              <div class="sk-val" id="outArrSaved">€130.8k</div>
+              <div class="sk-lbl">Projected ARR Saved</div>
+            </div>
+            <div class="sk-card">
+              <div class="sk-val" id="outNetGain">€103.0k</div>
+              <div class="sk-lbl">Net Financial Benefit</div>
+            </div>
+          </div>
+          <div class="chart-frame">
+            <svg id="churnSvg" viewBox="0 0 640 230" width="100%" height="230"></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: DYNAMIC PRICING -->
+      <div class="sim-body hidden" id="panelPricing">
+        <div class="controls">
+          <div class="ctrl-group">
+            <label>Your Ticket Price (€) <span id="valPrice">€125</span></label>
+            <input type="range" id="inPrice" min="55" max="210" step="1" value="125" oninput="updatePricingSim()">
+          </div>
+          <div class="ctrl-group">
+            <label>Competitor Price (€) <span id="valComp">€120</span></label>
+            <input type="range" id="inComp" min="75" max="180" step="5" value="120" oninput="updatePricingSim()">
+          </div>
+          <div class="ctrl-group">
+            <label>Unit Cost (€) <span id="valCost">€38</span></label>
+            <input type="range" id="inCost" min="25" max="65" step="1" value="38" oninput="updatePricingSim()">
+          </div>
+          <div class="ctrl-group">
+            <label>Seasonality</label>
+            <select id="inSeason" onchange="updatePricingSim()">
+              <option value="0.78">Low Season (0.78× demand)</option>
+              <option value="1.00">Shoulder Season (1.00× demand)</option>
+              <option value="1.38" selected>Peak Season (1.38× demand)</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <label>Booking Lead Window</label>
+            <select id="inLead" onchange="updatePricingSim()">
+              <option value="normal" selected>Standard / Early (Elasticity -1.55)</option>
+              <option value="lastmin">Last-Minute Business (Elasticity -1.12)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <div class="sim-kpis">
+            <div class="sk-card">
+              <div class="sk-val" id="outDemand">28 u</div>
+              <div class="sk-lbl">Predicted Demand (Units)</div>
+            </div>
+            <div class="sk-card green">
+              <div class="sk-val" id="outProfit">€2,420</div>
+              <div class="sk-lbl">Slot Gross Profit (€)</div>
+            </div>
+            <div class="sk-card gold">
+              <div class="sk-val" id="outOptPrice">€114</div>
+              <div class="sk-lbl">Profit-Maximising Price</div>
+            </div>
+            <div class="sk-card">
+              <div class="sk-val" id="outMargin">69.6%</div>
+              <div class="sk-lbl">Gross Margin (%)</div>
+            </div>
+          </div>
+          <div class="chart-frame">
+            <svg id="pricingSvg" viewBox="0 0 640 230" width="100%" height="230"></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO PROJECTS ===== -->
+<section id="projects" style="background:#fff; border-top:1px solid #e2e8f0; border-bottom:1px solid #e2e8f0;">
+  <div class="container">
+    <div class="sec-kicker">Verified Code, SQL &amp; Executive Visuals</div>
+    <h2 class="sec-title">5-Project Business Analytics &amp; AI Portfolio</h2>
+    <p class="sec-sub">Every repository includes runnable Python &amp; SQLite pipelines, reproducible metrics, and consulting-grade SVG visualisations.</p>
+
+    <div class="proj-grid">
+      <article class="proj-card gold">
+        <div>
+          <div class="proj-domain">B2B SaaS · Retention &amp; ROI</div>
+          <h3>European SaaS Churn &amp; Revenue-at-Risk</h3>
+          <div class="proj-metric">12k Accounts · 0.870 AUC · 369% ROI</div>
+          <p>6 SQL queries (CTEs &amp; window functions) + L2 Logistic Regression vs. GBDT across Ireland, UK, NL, DE &amp; LU, lifting retention ROI from 5% to 369% (€131k ARR saved).</p>
+          <div class="pills"><span class="pill">Python</span><span class="pill">SQL (SQLite)</span><span class="pill">NumPy ML</span><span class="pill">ROI Sizing</span></div>
+        </div>
+        <a class="proj-link" href="https://github.com/ealtindag21-cell/saas-churn-revenue-analytics" target="_blank">View Repository &amp; Charts ↗</a>
+      </article>
+
+      <article class="proj-card">
+        <div>
+          <div class="proj-domain">FinTech · Stripe / Adyen Workflow</div>
+          <h3>Payment Fraud &amp; Risk Analytics Engine</h3>
+          <div class="proj-metric">25k EU Tx (€7.21M) · 0.902 AUC · €305k Saved</div>
+          <p>Cost-sensitive imbalanced ML fraud detector balancing blocked fraud Euro volume (79.3% captured) against €25 false-decline customer friction cost.</p>
+          <div class="pills"><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">Cost-Sensitive ML</span><span class="pill">FinTech</span></div>
+        </div>
+        <a class="proj-link" href="https://github.com/ealtindag21-cell/fintech-fraud-credit-risk-engine" target="_blank">View Repository &amp; Charts ↗</a>
+      </article>
+
+      <article class="proj-card gold">
+        <div>
+          <div class="proj-domain">Revenue Management · Booking / Amazon</div>
+          <h3>Dynamic Pricing &amp; Elasticity Optimizer</h3>
+          <div class="proj-metric">15k Slots (€46.5M) · R² 0.863 · +4.91% Profit</div>
+          <p>Log-linear Ridge demand elasticity model + constrained pricing simulator across European corridors, generating +€1.27M estimated portfolio profit lift.</p>
+          <div class="pills"><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">Econometrics</span><span class="pill">Simulation</span></div>
+        </div>
+        <a class="proj-link" href="https://github.com/ealtindag21-cell/dynamic-pricing-revenue-optimizer" target="_blank">View Repository &amp; Charts ↗</a>
+      </article>
+
+      <article class="proj-card">
+        <div>
+          <div class="proj-domain">Applied AI · Automated BI</div>
+          <h3>AI SQL Business Analyst</h3>
+          <div class="proj-metric">NL-to-SQL · Safe Read-Only Guardrails</div>
+          <p>Translates plain-English business questions into validated read-only SQLite SQL with injection protection, auto-generating Markdown reports &amp; SVG charts.</p>
+          <div class="pills"><span class="pill">Python</span><span class="pill">NL2SQL</span><span class="pill">SQLite</span><span class="pill">AI Guardrails</span></div>
+        </div>
+        <a class="proj-link" href="https://github.com/ealtindag21-cell/ai-sql-business-analyst" target="_blank">View Repository &amp; Demo ↗</a>
+      </article>
+
+      <article class="proj-card gold">
+        <div>
+          <div class="proj-domain">Interview Readiness · Big Tech &amp; Big 4</div>
+          <h3>10 SQL Business Case Solutions</h3>
+          <div class="proj-metric">10/10 Automated Tests Passing</div>
+          <p>Runnable SQLite test suite solving Amazon, Stripe, Booking &amp; Deloitte SQL cases: MoM growth (LAG), rolling 7-day volume, Pareto 80/20, cohorts, and A/B test lift.</p>
+          <div class="pills"><span class="pill">CTEs</span><span class="pill">Window Functions</span><span class="pill">Cohorts</span><span class="pill">A/B Testing</span></div>
+        </div>
+        <a class="proj-link" href="https://github.com/ealtindag21-cell/sql-business-case-solutions" target="_blank">View SQL Solutions ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BACKGROUND & LEADERSHIP ===== -->
+<section id="background">
+  <div class="container">
+    <div class="sec-kicker">Academic &amp; Personal Foundation</div>
+    <h2 class="sec-title">Education, Leadership &amp; Distinctions</h2>
+    <p class="sec-sub">Combining international academic training with high-pressure teamwork and mentoring discipline.</p>
+
+    <div class="bg-grid">
+      <div class="bg-card">
+        <h4>🎓 UWE Bristol (2025 – 2028)</h4>
+        <p>BSc (Hons) Computer Science (Year 2), Bristol, UK. Focus on Software Development, Data Analysis, AI &amp; Algorithms.</p>
+      </div>
+      <div class="bg-card">
+        <h4>🇨🇦 Toronto Immersion (2023 – 2024)</h4>
+        <p>8-month full-time academic English language programme in Toronto, Canada (Certificate Awarded).</p>
+      </div>
+      <div class="bg-card">
+        <h4>⚽ Football &amp; Tennis Coaching</h4>
+        <p>UWE Bristol Football Squad &amp; established Turkish club career since age 6; licensed tennis competitor &amp; youth/amateur coach.</p>
+      </div>
+      <div class="bg-card">
+        <h4>🏆 Athletics #11 &amp; Classical Piano</h4>
+        <p>Ranked 11th at the Turkish National Athletics Championships; multi-year formal classical piano training with accredited certificates.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p style="color:#fff; font-weight:700; font-size:15px; margin-bottom:6px;">Efe Altindag — Bristol, United Kingdom</p>
+    <p>
+      <a href="mailto:ealtindag21@gmail.com">ealtindag21@gmail.com</a> &nbsp;·&nbsp;
+      +44 7417 380407 / +90 532 066 0544 &nbsp;·&nbsp;
+      <a href="https://linkedin.com/in/efe-altindag" target="_blank">LinkedIn</a> &nbsp;·&nbsp;
+      <a href="https://github.com/ealtindag21-cell" target="_blank">GitHub</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+function switchTab(tab) {
+  document.getElementById('tabBtnChurn').classList.toggle('active', tab === 'churn');
+  document.getElementById('tabBtnPricing').classList.toggle('active', tab === 'pricing');
+  document.getElementById('panelChurn').classList.toggle('hidden', tab !== 'churn');
+  document.getElementById('panelPricing').classList.toggle('hidden', tab !== 'pricing');
+}
+
+function updateChurnSim() {
+  const nRisk = parseInt(document.getElementById('inRiskAcc').value, 10);
+  const topN = Math.min(parseInt(document.getElementById('inTopN').value, 10), nRisk);
+  const csCost = parseFloat(document.getElementById('inCsCost').value);
+  const saveRate = parseFloat(document.getElementById('inSaveRate').value) / 100.0;
+
+  document.getElementById('valRiskAcc').textContent = nRisk.toLocaleString();
+  document.getElementById('valTopN').textContent = topN;
+  document.getElementById('valCsCost').textContent = '€' + csCost;
+  document.getElementById('valSaveRate').textContent = Math.round(saveRate * 100) + '%';
+
+  // Calibrated to verified SaaS project distribution (~€630 avg expected ARR at risk; top accounts ~€1,994)
+  const totalRiskArr = nRisk * 630.27;
+  const topArr = Math.min(totalRiskArr * 0.72, topN * 1994.15 * Math.pow(100 / Math.max(topN, 1), 0.18));
+  const remCount = Math.max(0, nRisk - topN);
+  const remArr = Math.max(0, totalRiskArr - topArr);
+
+  // Strategy A: Naive blanket high-touch
+  const naiveSaved = totalRiskArr * saveRate;
+  const naiveCost = nRisk * csCost;
+  const naiveNet = naiveSaved - naiveCost;
+  const naiveRoi = naiveCost > 0 ? (naiveNet / naiveCost) * 100 : 0;
+
+  // Strategy B: Segmented (High-touch on Top N + €12 automated digital flow at 60% of high-touch save rate)
+  const segSaved = topArr * saveRate + remArr * (saveRate * 0.60);
+  const segCost = topN * csCost + remCount * 12.0;
+  const segNet = segSaved - segCost;
+  const segRoi = segCost > 0 ? (segNet / segCost) * 100 : 0;
+
+  document.getElementById('outSegRoi').textContent = segRoi.toFixed(1) + '%';
+  document.getElementById('outNaiveRoi').textContent = naiveRoi.toFixed(1) + '%';
+  document.getElementById('outArrSaved').textContent = '€' + (segSaved / 1000).toFixed(1) + 'k';
+  document.getElementById('outNetGain').textContent = '€' + (segNet / 1000).toFixed(1) + 'k';
+
+  const maxBar = Math.max(Math.abs(naiveNet), Math.abs(segNet), naiveCost, segSaved, 50000);
+  const wScale = v => Math.max(4, (Math.max(0, v) / maxBar) * 340);
+
+  const svg = document.getElementById('churnSvg');
+  svg.innerHTML = `
+    <text x="16" y="24" font-size="13.5" font-weight="700" fill="#0b1c36">Live Financial Comparison: Segmented vs. Blanket Outreach (EUR)</text>
+    <text x="16" y="64" font-size="12" font-weight="700" fill="#15803d">Segmented Net Benefit</text>
+    <rect x="180" y="48" width="${wScale(segNet)}" height="24" rx="5" fill="#16a34a"/>
+    <text x="${188 + wScale(segNet)}" y="64" font-size="12" font-weight="800" fill="#15803d">€${Math.round(segNet).toLocaleString()} (${segRoi.toFixed(0)}% ROI)</text>
+
+    <text x="16" y="108" font-size="12" font-weight="600" fill="#334155">Segmented Total Cost</text>
+    <rect x="180" y="92" width="${wScale(segCost)}" height="22" rx="5" fill="#16335e"/>
+    <text x="${188 + wScale(segCost)}" y="108" font-size="12" font-weight="700" fill="#16335e">€${Math.round(segCost).toLocaleString()}</text>
+
+    <text x="16" y="156" font-size="12" font-weight="700" fill="${naiveNet >= 0 ? '#b45309' : '#dc2626'}">Blanket Net Benefit</text>
+    <rect x="180" y="140" width="${wScale(naiveNet)}" height="24" rx="5" fill="${naiveNet >= 0 ? '#d4a64a' : '#dc2626'}"/>
+    <text x="${188 + wScale(naiveNet)}" y="156" font-size="12" font-weight="800" fill="${naiveNet >= 0 ? '#b45309' : '#dc2626'}">€${Math.round(naiveNet).toLocaleString()} (${naiveRoi.toFixed(0)}% ROI)</text>
+
+    <text x="16" y="200" font-size="12" font-weight="600" fill="#64748b">Blanket Total Cost</text>
+    <rect x="180" y="184" width="${wScale(naiveCost)}" height="22" rx="5" fill="#94a3b8"/>
+    <text x="${188 + wScale(naiveCost)}" y="200" font-size="12" font-weight="700" fill="#64748b">€${Math.round(naiveCost).toLocaleString()}</text>
+    <line x1="180" y1="40" x2="180" y2="214" stroke="#cbd5e1" stroke-width="1.5"/>
+  `;
+}
+
+function updatePricingSim() {
+  const price = parseFloat(document.getElementById('inPrice').value);
+  const comp = parseFloat(document.getElementById('inComp').value);
+  const cost = parseFloat(document.getElementById('inCost').value);
+  const season = parseFloat(document.getElementById('inSeason').value);
+  const lead = document.getElementById('inLead').value;
+  const elast = lead === 'lastmin' ? -1.12 : -1.55;
+  const leadMult = lead === 'lastmin' ? 1.32 : 1.00;
+
+  document.getElementById('valPrice').textContent = '€' + price;
+  document.getElementById('valComp').textContent = '€' + comp;
+  document.getElementById('valCost').textContent = '€' + cost;
+
+  const demandAt = p => Math.min(110, Math.max(1, 28 * season * leadMult * Math.pow(p / 95, elast) * Math.pow(comp / p, 0.42)));
+  const profitAt = p => demandAt(p) * Math.max(0, p - cost);
+
+  const curDem = demandAt(price);
+  const curProf = profitAt(price);
+  const margin = ((price - cost) / price) * 100;
+
+  // Find optimal price between cost+10 and 210
+  let optP = price, optProf = -1;
+  const pts = [];
+  for (let p = 55; p <= 210; p += 3) {
+    const pr = profitAt(p);
+    pts.push([p, pr]);
+    if (p >= cost + 10 && pr > optProf) {
+      optProf = pr;
+      optP = p;
+    }
+  }
+
+  document.getElementById('outDemand').textContent = curDem.toFixed(1) + ' u';
+  document.getElementById('outProfit').textContent = '€' + Math.round(curProf).toLocaleString();
+  document.getElementById('outOptPrice').textContent = '€' + Math.round(optP);
+  document.getElementById('outMargin').textContent = margin.toFixed(1) + '%';
+
+  const maxP = Math.max(optProf * 1.18, 500);
+  const toX = p => 56 + ((p - 55) / 155) * 545;
+  const toY = v => 190 - (v / maxP) * 145;
+  const poly = pts.map(([p, v]) => `${toX(p).toFixed(1)},${toY(v).toFixed(1)}`).join(' ');
+
+  const cx = toX(price), cy = toY(curProf);
+  const ox = toX(optP), oy = toY(optProf);
+
+  document.getElementById('pricingSvg').innerHTML = `
+    <text x="16" y="24" font-size="13.5" font-weight="700" fill="#0b1c36">Live Gross Profit Curve Across Price Points (EUR / Slot)</text>
+    <line x1="56" y1="190" x2="605" y2="190" stroke="#94a3b8" stroke-width="1.3"/>
+    <line x1="56" y1="42" x2="56" y2="190" stroke="#94a3b8" stroke-width="1.3"/>
+    <polyline fill="none" stroke="#16335e" stroke-width="3" points="${poly}"/>
+    <line x1="${ox.toFixed(1)}" y1="${oy.toFixed(1)}" x2="${ox.toFixed(1)}" y2="190" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4,4"/>
+    <circle cx="${ox.toFixed(1)}" cy="${oy.toFixed(1)}" r="6" fill="#16a34a" stroke="#fff" stroke-width="2"/>
+    <text x="${Math.min(ox + 8, 495).toFixed(1)}" y="${Math.max(oy - 8, 50).toFixed(1)}" font-size="11.5" font-weight="800" fill="#15803d">Optimal €${Math.round(optP)} (€${Math.round(optProf).toLocaleString()})</text>
+    <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="6.5" fill="#d4a64a" stroke="#0b1c36" stroke-width="2"/>
+    <text x="${Math.min(cx + 8, 500).toFixed(1)}" y="${Math.min(cy + 16, 184).toFixed(1)}" font-size="11" font-weight="700" fill="#0b1c36">Selected €${price}</text>
+    <text x="56" y="210" font-size="11" fill="#64748b">€55</text>
+    <text x="328" y="210" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Ticket Price (EUR)</text>
+    <text x="601" y="210" text-anchor="end" font-size="11" fill="#64748b">€210</text>
+  `;
+}
+
+updateChurnSim();
+updatePricingSim();
+</script>
+</body>
+</html>
