@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+<rect width="100%" height="100%" fill="#0b1528" rx="12"/>
+<rect x="0" y="0" width="960" height="62" fill="#10213d" rx="12"/>
+<rect x="0" y="59" width="960" height="3" fill="#d4a64a"/>
+<text x="28" y="30" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700">European B2B SaaS Financial Model — 3-Scenario ARR Trajectory &amp; Rule of 40</text>
+<text x="28" y="49" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="11.5">Output of 4-Tab Dynamic Excel Model (European_SaaS_Executive_KPI_Model.xlsx) · Live Formulas, SUMIFS &amp; Sensitivity Matrix</text>
+<text x="64" y="82" fill="#e2e8f0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700">12-Month Annualized Run-Rate (ARR €M) by Scenario</text>
+<line x1="64" y1="366.0" x2="564" y2="366.0" stroke="#1e293b" stroke-width="1"/>
+<text x="56" y="370.0" text-anchor="end" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">€0.0M</text>
+<line x1="64" y1="312.0" x2="564" y2="312.0" stroke="#1e293b" stroke-width="1"/>
+<text x="56" y="316.0" text-anchor="end" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">€0.8M</text>
+<line x1="64" y1="258.0" x2="564" y2="258.0" stroke="#1e293b" stroke-width="1"/>
+<text x="56" y="262.0" text-anchor="end" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">€1.6M</text>
+<line x1="64" y1="204.0" x2="564" y2="204.0" stroke="#1e293b" stroke-width="1"/>
+<text x="56" y="208.0" text-anchor="end" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">€2.4M</text>
+<line x1="64" y1="150.0" x2="564" y2="150.0" stroke="#1e293b" stroke-width="1"/>
+<text x="56" y="154.0" text-anchor="end" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">€3.3M</text>
+<line x1="64" y1="96.0" x2="564" y2="96.0" stroke="#1e293b" stroke-width="1"/>
+<text x="56" y="100.0" text-anchor="end" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">€4.1M</text>
+<text x="64.0" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Jan</text>
+<text x="109.5" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Feb</text>
+<text x="154.9" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Mar</text>
+<text x="200.4" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Apr</text>
+<text x="245.8" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">May</text>
+<text x="291.3" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Jun</text>
+<text x="336.7" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Jul</text>
+<text x="382.2" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Aug</text>
+<text x="427.6" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Sep</text>
+<text x="473.1" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Oct</text>
+<text x="518.5" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Nov</text>
+<text x="564.0" y="384" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="10">Dec</text>
+<polygon points="64.0,236.3 109.5,227.9 154.9,219.1 200.4,209.8 245.8,200.0 291.3,189.8 336.7,178.9 382.2,167.6 427.6,155.7 473.1,143.1 518.5,130.0 564.0,116.0 564.0,244.9 518.5,246.4 473.1,247.8 427.6,249.3 382.2,250.7 336.7,252.0 291.3,253.2 245.8,254.5 200.4,255.7 154.9,257.0 109.5,258.3 64.0,259.7" fill="#3b82f6" fill-opacity="0.10"/>
+<polyline fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-dasharray="5,4" points="64.0,259.7 109.5,258.3 154.9,257.0 200.4,255.7 245.8,254.5 291.3,253.2 336.7,252.0 382.2,250.7 427.6,249.3 473.1,247.8 518.5,246.4 564.0,244.9"/>
+<polyline fill="none" stroke="#3b82f6" stroke-width="3.2" points="64.0,249.9 109.5,245.2 154.9,240.5 200.4,235.5 245.8,230.6 291.3,225.3 336.7,219.9 382.2,214.3 427.6,208.6 473.1,202.7 518.5,196.7 564.0,190.3"/>
+<polyline fill="none" stroke="#f0ca75" stroke-width="3" points="64.0,236.3 109.5,227.9 154.9,219.1 200.4,209.8 245.8,200.0 291.3,189.8 336.7,178.9 382.2,167.6 427.6,155.7 473.1,143.1 518.5,130.0 564.0,116.0"/>
+<circle cx="564.0" cy="116.0" r="4.5" fill="#f0ca75"/>
+<text x="558.0" y="108.0" text-anchor="end" fill="#f0ca75" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700">Upside €3.77M</text>
+<circle cx="564.0" cy="190.3" r="4.5" fill="#60a5fa"/>
+<text x="558.0" y="182.3" text-anchor="end" fill="#60a5fa" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700">Base €2.65M</text>
+<circle cx="564.0" cy="244.9" r="4.5" fill="#cbd5e1"/>
+<text x="558.0" y="236.9" text-anchor="end" fill="#cbd5e1" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700">Down €1.82M</text>
+<text x="635" y="82" fill="#e2e8f0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700">Year-End ARR, FY26 EBITDA &amp; Rule of 40</text>
+<line x1="635" y1="366" x2="920" y2="366" stroke="#334155" stroke-width="1.2"/>
+<rect x="653" y="260.7" width="58" height="105.3" fill="#64748b" rx="5"/>
+<text x="682.0" y="252.7" text-anchor="middle" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">€1.82M</text>
+<text x="682.0" y="382" text-anchor="middle" fill="#e2e8f0" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700">Downside</text>
+<text x="682.0" y="397" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="9.5">EBITDA €66k</text>
+<text x="682.0" y="411" text-anchor="middle" fill="#f0ca75" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700">Rule40: 19%</text>
+<rect x="747" y="213.2" width="58" height="152.8" fill="#1d4ed8" rx="5"/>
+<text x="776.0" y="205.2" text-anchor="middle" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">€2.65M</text>
+<text x="776.0" y="382" text-anchor="middle" fill="#e2e8f0" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700">Base Case</text>
+<text x="776.0" y="397" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="9.5">EBITDA €327k</text>
+<text x="776.0" y="411" text-anchor="middle" fill="#f0ca75" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700">Rule40: 72%</text>
+<rect x="841" y="148.6" width="58" height="217.4" fill="#d4a64a" rx="5"/>
+<text x="870.0" y="140.6" text-anchor="middle" fill="#ffffff" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700">€3.77M</text>
+<text x="870.0" y="382" text-anchor="middle" fill="#e2e8f0" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700">Upside</text>
+<text x="870.0" y="397" text-anchor="middle" fill="#94a3b8" font-family="Helvetica,Arial,sans-serif" font-size="9.5">EBITDA €685k</text>
+<text x="870.0" y="411" text-anchor="middle" fill="#f0ca75" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700">Rule40: 130%</text>
+<text x="28" y="426" fill="#64748b" font-family="Helvetica,Arial,sans-serif" font-size="10">Efe Altindag · github.com/ealtindag21-cell/excel-saas-kpi-financial-model</text>
+</svg>

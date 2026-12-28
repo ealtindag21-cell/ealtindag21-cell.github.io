@@ -407,7 +407,7 @@
     <div class="nav-links">
       <a href="#simulator">Simulators</a>
       <a href="#gallery">Chart Gallery</a>
-      <a href="#projects">Portfolio (6)</a>
+      <a href="#projects">Portfolio (7)</a>
       <a href="#background">Background</a>
       <a class="btn-gold" href="Efe_Altindag_CV.pdf" target="_blank">Download CV (PDF) ↓</a>
     </div>
@@ -423,6 +423,7 @@
     </p>
     <div class="hero-actions">
       <a class="btn-primary" href="Efe_Altindag_CV.pdf" target="_blank">Download Executive CV (PDF) ↓</a>
+      <a class="btn-outline" href="Efe_Altindag_CV_ATS.pdf" target="_blank">ATS CV (PDF) ↓</a>
       <a class="btn-outline" href="#simulator">Interactive Simulators ↓</a>
       <a class="btn-outline" href="#gallery">Visual Chart Gallery ↓</a>
       <a class="btn-outline" href="https://github.com/ealtindag21-cell" target="_blank">GitHub ↗</a>
@@ -588,6 +589,7 @@
         <button class="sim-tab" id="gTab3" onclick="selectChart(3)">4. ML Churn ROC-AUC</button>
         <button class="sim-tab" id="gTab4" onclick="selectChart(4)">5. FinTech Fraud ROI</button>
         <button class="sim-tab" id="gTab5" onclick="selectChart(5)">6. Pricing Elasticity</button>
+        <button class="sim-tab" id="gTab6" onclick="selectChart(6)">7. Excel SaaS Model</button>
       </div>
       <div style="padding:22px; background:#fff; text-align:center;">
         <img id="galleryImg" src="charts/05_worldbank_gdp.svg" alt="Executive Analytics Chart" style="max-width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;">
@@ -603,10 +605,20 @@
 <section id="projects" style="background:#fff; border-top:1px solid #e2e8f0; border-bottom:1px solid #e2e8f0;">
   <div class="container">
     <div class="sec-kicker">Verified Code, SQL &amp; Executive Visuals</div>
-    <h2 class="sec-title">6-Project Business Analytics &amp; AI Portfolio</h2>
-    <p class="sec-sub">Every repository includes runnable Python &amp; SQLite pipelines, reproducible metrics, and consulting-grade SVG visualisations.</p>
+    <h2 class="sec-title">7-Project Business Analytics, Excel &amp; AI Portfolio</h2>
+    <p class="sec-sub">Every repository includes runnable Python, SQLite, or dynamic Excel pipelines, reproducible metrics, and consulting-grade SVG visualisations.</p>
 
     <div class="proj-grid">
+      <article class="proj-card" style="border-top-color:#1d4ed8;">
+        <div>
+          <div class="proj-domain" style="color:#1d4ed8;">Excel FP&amp;A · Dynamic Financial Model</div>
+          <h3>European SaaS Executive KPI &amp; Excel Model</h3>
+          <div class="proj-metric" style="background:#dbeafe; color:#1e40af;">4-Tab .xlsx · €2.65M ARR · 72.3% Rule of 40</div>
+          <p>Institutional 4-tab Excel workbook (live SUMIFS, INDEX scenario toggle, 12-month cohort P&amp;L &amp; 2-way Churn × ARPA sensitivity matrix) across 5 European hubs.</p>
+          <div class="pills"><span class="pill">Excel (SUMIFS/INDEX)</span><span class="pill">FP&amp;A</span><span class="pill">LTV:CAC 7.1x</span><span class="pill">Python</span></div>
+        </div>
+        <a class="proj-link" href="https://github.com/ealtindag21-cell/excel-saas-kpi-financial-model" target="_blank">Download Excel Model &amp; Code ↗</a>
+      </article>
       <article class="proj-card" style="border-top-color:#16a34a;">
         <div>
           <div class="proj-domain" style="color:#15803d;">Real Public Data · World Bank &amp; Eurostat</div>
@@ -698,6 +710,7 @@
       <div class="bg-card" style="border-left-color:#16335e;">
         <h4>🏅 Verified Certifications (Dec 2026)</h4>
         <p>
+          <strong>Google Analytics Certification (GA4)</strong> · <a href="https://skillshop.credential.net/90078f83-a641-4fb9-a6ed-56f9a065721a#acc.hDj6UFIw" target="_blank" style="color:#b85d19; font-weight:700;">Verify ↗</a><br>
           <strong>HackerRank SQL (Advanced)</strong> · <a href="https://www.hackerrank.com/certificates/6ac7d8e00543" target="_blank" style="color:#16335e; font-weight:700;">Verify ↗</a><br>
           <strong>HackerRank Python (Basic)</strong> · <a href="https://www.hackerrank.com/certificates/645a9b64b08c" target="_blank" style="color:#16335e; font-weight:700;">Verify ↗</a><br>
           <strong>HackerRank Java (Basic)</strong> · <a href="https://www.hackerrank.com/certificates/f349db5bc07e" target="_blank" style="color:#16335e; font-weight:700;">Verify ↗</a>
@@ -857,7 +870,8 @@ const GALLERY_CHARTS = [
   {src: 'charts/01_saas_churn.svg', cap: 'European SaaS Portfolio (12,000 accounts): Monthly plans churn 4x–8x faster than annual contracts across all tiers.'},
   {src: 'charts/02_ml_roc.svg', cap: 'ML Churn Prediction (Test n = 2,400): Top GBDT drivers & 0.870 ROC-AUC / 3.49x top-decile risk lift.'},
   {src: 'charts/03_fintech_roi.svg', cap: 'FinTech Fraud Risk Engine (25k EU tx): Cost-sensitive threshold optimisation maximising net savings (~€305k portfolio est.).'},
-  {src: 'charts/04_pricing_curve.svg', cap: 'Dynamic Pricing Simulator (15k EU slots): Log-linear price elasticity balancing unit demand vs. peak slot gross profit.'}
+  {src: 'charts/04_pricing_curve.svg', cap: 'Dynamic Pricing Simulator (15k EU slots): Log-linear price elasticity balancing unit demand vs. peak slot gross profit.'},
+  {src: 'charts/07_excel_saas_model.svg', cap: '4-Tab Dynamic Excel SaaS Financial Model: 12-Month ARR Trajectory, FY26 EBITDA & Rule of 40 across Downside, Base & Upside cases.'}
 ];
 
 function selectChart(idx) {
